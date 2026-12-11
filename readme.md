@@ -1,6 +1,6 @@
-# Obsidian Obsidian — Neon Breakout
+# obsidian obsidian — neon breakout
 
-A neon breakout arcade: 6 rows × 10 columns of destructible bricks, mouse/touch/keyboard paddle control, progressive levels and persistent high score.
+a neon breakout arcade: 6 rows × 10 columns of destructible bricks, mouse/touch/keyboard paddle control, progressive levels and persistent high score.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A neon breakout arcade: 6 rows × 10 columns of destructible bricks, mouse/touch
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20typescript-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/obsidian-obsidian/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/obsidian-obsidian/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ A neon breakout arcade: 6 rows × 10 columns of destructible bricks, mouse/touch
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
 - 6×10 destructible brick field
-- Mouse, touch and arrow-key controls
-- Ball speed increases per level
-- Persistent best score via localStorage
-- Responsive canvas rendering
-- English/German interface
+- mouse, touch and arrow-key controls
+- ball speed increases per level
+- persistent best score via localstorage
+- responsive canvas rendering
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/obsidian-obsidian.git
@@ -40,26 +40,26 @@ cd obsidian-obsidian
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
-### Obsidian Obsidian — Neon Breakout
+### obsidian obsidian — neon breakout
 
-Ein Neon-Breakout-Arcadespiel: 6 Reihen × 10 Spalten zerstörbarer Steine, Maus-/Touch-/Tastatursteuerung, progressive Level und gespeicherter Highscore.
+ein neon-breakout-arcadespiel: 6 reihen × 10 spalten zerstörbarer steine, maus-/touch-/tastatursteuerung, progressive level und gespeicherter highscore.
 
-### Funktionen
+### funktionen
 
-- 6×10 zerstörbares Steinfeld
-- Maus-, Touch- und Pfeiltasten-Steuerung
-- Balltempo steigt pro Level
-- Highscore via localStorage
-- Responsives Canvas-Rendering
-- Englische/deutsche Oberfläche
+- 6×10 zerstörbares steinfeld
+- maus-, touch- und pfeiltasten-steuerung
+- balltempo steigt pro level
+- highscore via localstorage
+- responsives canvas-rendering
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/obsidian-obsidian.git
@@ -67,18 +67,14 @@ cd obsidian-obsidian
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
